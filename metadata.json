@@ -1,0 +1,6 @@
+{
+  "name": "Mithila Test Restaurant",
+  "description": "A premium, responsive, high-end website for Mithila Test Restaurant, offering an authentic taste of Mithila with pure vegetarian and non-vegetarian delights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
